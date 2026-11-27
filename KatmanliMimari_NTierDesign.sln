@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KatmanliMimari_NTierDesign.UI", "KatmanliMimari_NTierDesign.UI\KatmanliMimari_NTierDesign.UI.csproj", "{6C6EC96B-EB5D-4967-B5D6-A24C01A2B621}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KatmanliMimari_NTierDesign.BusinessLayer", "KatmanliMimari_NTierDesign.BusinessLayer\KatmanliMimari_NTierDesign.BusinessLayer.csproj", "{0076FE8C-71E8-4C9F-B161-52BF2577F89C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KatmanliMimari_NTierDesign.DataLayer", "KatmanliMimari_NTierDesign.DataLayer\KatmanliMimari_NTierDesign.DataLayer.csproj", "{6FD369A2-3B56-4A5A-8E93-4115DE68BF30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KatmanliMimari_NTierDesign.TypeLayer", "KatmanliMimari_NTierDesign.TypeLayer\KatmanliMimari_NTierDesign.TypeLayer.csproj", "{0095A6AB-11A4-4019-9230-36508C8E893D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C6EC96B-EB5D-4967-B5D6-A24C01A2B621}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C6EC96B-EB5D-4967-B5D6-A24C01A2B621}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C6EC96B-EB5D-4967-B5D6-A24C01A2B621}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C6EC96B-EB5D-4967-B5D6-A24C01A2B621}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0076FE8C-71E8-4C9F-B161-52BF2577F89C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0076FE8C-71E8-4C9F-B161-52BF2577F89C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0076FE8C-71E8-4C9F-B161-52BF2577F89C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0076FE8C-71E8-4C9F-B161-52BF2577F89C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FD369A2-3B56-4A5A-8E93-4115DE68BF30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FD369A2-3B56-4A5A-8E93-4115DE68BF30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FD369A2-3B56-4A5A-8E93-4115DE68BF30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FD369A2-3B56-4A5A-8E93-4115DE68BF30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0095A6AB-11A4-4019-9230-36508C8E893D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0095A6AB-11A4-4019-9230-36508C8E893D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0095A6AB-11A4-4019-9230-36508C8E893D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0095A6AB-11A4-4019-9230-36508C8E893D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4AD556B9-9442-4CA9-9A86-4134CA2ADF07}
+	EndGlobalSection
+EndGlobal
