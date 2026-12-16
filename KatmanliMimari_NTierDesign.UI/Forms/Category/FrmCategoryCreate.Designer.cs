@@ -57,6 +57,7 @@
             this.label2.Size = new System.Drawing.Size(189, 29);
             this.label2.TabIndex = 1;
             this.label2.Text = "KATEGORİ ADI";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // txt_CategoryName
             // 
@@ -89,6 +90,7 @@
             this.lbl_Telephone.Size = new System.Drawing.Size(27, 29);
             this.lbl_Telephone.TabIndex = 4;
             this.lbl_Telephone.Text = "0";
+            this.lbl_Telephone.Click += new System.EventHandler(this.lbl_Telephone_Click);
             // 
             // FrmCategoryCreate
             // 

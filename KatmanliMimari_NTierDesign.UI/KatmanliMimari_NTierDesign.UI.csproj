@@ -117,8 +117,17 @@
     <EmbeddedResource Include="Forms\Category\FrmCategoryCreate.resx">
       <DependentUpon>FrmCategoryCreate.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Category\FrmCategoryRUD.resx">
+      <DependentUpon>FrmCategoryRUD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Employee\FrmEmployeeCreate.resx">
+      <DependentUpon>FrmEmployeeCreate.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\FrmMenu.resx">
       <DependentUpon>FrmMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Order\FrmOrderCreate.resx">
+      <DependentUpon>FrmOrderCreate.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Product\FrmProductCreate.resx">
       <DependentUpon>FrmProductCreate.cs</DependentUpon>

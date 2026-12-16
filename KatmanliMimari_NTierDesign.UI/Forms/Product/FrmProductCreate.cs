@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using KatmanliMimari_NTierDesign.BusinessLayer;
 using KatmanliMimari_NTierDesign.TypeLayer;
 
 namespace KatmanliMimari_NTierDesign.UI.Forms.Product
@@ -48,18 +49,28 @@ namespace KatmanliMimari_NTierDesign.UI.Forms.Product
         {
             if (txt_ProductName.Text.Trim().Length > 0)
             {
-                //string ProductName = ConsoleReadline();
                 string ProductName = txt_ProductName.Text;
-                MessageBox.Show("Ürün başarıyla kaydedildi.");
+                decimal UnitPrice = Convert.ToDecimal(txt_UnitPrice.Text);
+                int UnitsInStock = Convert.ToInt32(txt_UnitsInStock.Text);
+                int CategoryID = cmb_CategoryID.SelectedIndex;
+                int SupplierID = cmb_SupplierID.SelectedIndex;
+
+                Cls_Product cls_Product = new Cls_Product();
+                bool Answer = cls_Product.Save(ProductName, UnitPrice, UnitsInStock, CategoryID, SupplierID);
+                if (Answer == true)
+                {
+                    MessageBox.Show("Ürün başarıyla kaydedildi.");
+                }
+                else
+                {
+                    MessageBox.Show("HATA!!! Ürün kaydedilemedi...");
+                }
             }
             else
             {
                 MessageBox.Show("Ürün adı girmediniz.");
             }
-            decimal UnitPrice = Convert.ToDecimal(txt_UnitPrice.Text);
-            int UnitsInStock = Convert.ToInt32(txt_UnitsInStock.Text);
-            int CategoryID = cmb_CategoryID.SelectedIndex;
-            int SupplierID = cmb_SupplierID.SelectedIndex;
+          
         }
     }
 }

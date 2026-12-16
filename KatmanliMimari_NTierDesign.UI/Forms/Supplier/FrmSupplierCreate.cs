@@ -1,4 +1,5 @@
-﻿using KatmanliMimari_NTierDesign.TypeLayer;
+﻿using KatmanliMimari_NTierDesign.BusinessLayer;
+using KatmanliMimari_NTierDesign.TypeLayer;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -31,7 +32,16 @@ namespace KatmanliMimari_NTierDesign.UI.Forms.Supplier
             {
                 string SupplierName = txt_SupplierName.Text;
                 btn_Save.BackColor = Color.DarkSlateGray;
-                MessageBox.Show("Marka başarıyla kaydedildi.");
+                Cls_Supplier cls_Supplier = new Cls_Supplier();
+                string Answer = cls_Supplier.Save(SupplierName);
+                if (Answer == "Başarılı")
+                {
+                    MessageBox.Show("Marka başarıyla kaydedildi.");
+                }
+                else
+                {
+                    MessageBox.Show("HATA!!! Marka kaydedilemedi.");       
+                }
             }
             else
             {

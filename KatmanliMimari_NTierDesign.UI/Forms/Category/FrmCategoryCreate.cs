@@ -42,9 +42,15 @@ namespace KatmanliMimari_NTierDesign.UI.Forms.Category
 
                 //formül:
                 //tip değişken adı = değeri
+                if (Answer == "Başarılı")
+                {
+                    MessageBox.Show("Kategori başarıyla kaydedildi...");
+                }
+                else
+                {
+                    MessageBox.Show("HATA!!! Kategori kaydedilemedi.");
+                }
 
-
-                MessageBox.Show("Kategori başarıyla kaydedildi.");
             }
             else
             {
@@ -71,6 +77,16 @@ namespace KatmanliMimari_NTierDesign.UI.Forms.Category
                 btn_Save.Visible=false; //görünmez
                // btn_Save.Enabled = false; //görünür ama tıklanmaz
             }
+        }
+
+        private void lbl_Telephone_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
