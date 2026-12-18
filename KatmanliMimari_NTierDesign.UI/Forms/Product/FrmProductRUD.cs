@@ -16,5 +16,15 @@ namespace KatmanliMimari_NTierDesign.UI.Forms.Product
         {
             InitializeComponent();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FrmProductRUD_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

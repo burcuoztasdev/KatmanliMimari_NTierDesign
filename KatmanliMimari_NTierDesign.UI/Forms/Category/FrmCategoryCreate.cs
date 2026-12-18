@@ -44,6 +44,8 @@ namespace KatmanliMimari_NTierDesign.UI.Forms.Category
                 //tip değişken adı = değeri
                 if (Answer == "Başarılı")
                 {
+                    txt_CategoryName.Text = "";
+                    //txt_CategoryName.Clear();
                     MessageBox.Show("Kategori başarıyla kaydedildi...");
                 }
                 else

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using KatmanliMimari_NTierDesign.BusinessLayer;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +16,17 @@ namespace KatmanliMimari_NTierDesign.UI.Forms.Category
         public FrmCategoryRUD()
         {
             InitializeComponent();
+        }
+
+        private void FrmCategoryRUD_Load(object sender, EventArgs e)
+        {
+            Cls_Category cls_Category = new Cls_Category();
+            string CategoryList = cls_Category.Select();
+
+            foreach (var item in CategoryList)
+            {
+                //Listwiev i kategorilerle dolduracağız
+            }
         }
     }
 }
